@@ -1,0 +1,32 @@
+{
+  "name": "kapri",
+  "version": "1.0.0",
+  "description": "Kapruka AI Shopping Agent — Kapruka Agent Challenge 2026",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix app run dev",
+    "dev:api": "tsx watch lib/start.ts",
+    "dev:live": "npm --prefix app run dev -- --mode live",
+    "build": "npm --prefix app run build",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p app",
+    "test": "vitest run",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.105.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.5.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.10",
+    "playwright": "^1.66.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}
