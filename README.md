@@ -4,7 +4,7 @@ A conversational gift shopping assistant for Kapruka, built by [Akila Kavinda We
 
 Ask for a birthday gift within a budget, compare the results, personalize a cake and review delivery costs in one conversation. Kapri uses Claude to interpret requests and the Model Context Protocol (MCP) to retrieve catalog and delivery information.
 
-[Run locally](#run-locally) · [Screenshots](#screenshots) · [Agent design](docs/architecture.md) · [Contributing](CONTRIBUTING.md)
+**[Try the browser demo](https://akila-weera.github.io/kapri/)** · [Run locally](#run-locally) · [Screenshots](#screenshots) · [Agent design](docs/architecture.md) · [Contributing](CONTRIBUTING.md)
 
 ![Kapri displaying four sample birthday gifts priced below LKR 5,000 with wishlist and cart controls](docs/screenshots/discovery.png)
 
